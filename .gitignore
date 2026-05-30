@@ -1,0 +1,47 @@
+# Version control ignore rules for TRANSOFT INFOTECH AI Quotation Maker
+
+# Dependency directories
+node_modules/
+venv/
+.venv/
+env/
+.env/
+
+# Build and distribution outputs
+dist/
+build/
+dist-desktop/
+frontend-dist/
+*.spec
+*.exe
+*.dll
+*.so
+*.dylib
+
+# Databases
+*.db
+*.sqlite
+database.db
+ai_quotation.db
+
+# Temporary and log files
+*.log
+null
+temp/
+tmp/
+uploads/
+exports/
+
+# Python cache files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+
+# IDE and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
